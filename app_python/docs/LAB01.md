@@ -177,3 +177,6 @@ is disabled on this system". Running
 for my user only.
 
 ## 6. GitHub Community
+GitHub: nazarkomarko2009-eng
+
+Starring a project shows its maintainers that people actually use and value their work, and more stars make the project easier to find on GitHub, which brings new users and contributors. Following other developers lets me see what they build and star in my feed, so I discover useful tools and learn from how experienced people organize their code. It also makes it easier to connect with classmates and work together on labs.
